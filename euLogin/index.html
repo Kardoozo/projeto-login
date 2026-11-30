@@ -20,7 +20,7 @@
                 <h1>Login</h1>
             <p>Seja Bem-vindo(a). Faça login para acessar sua conta.</p>
 
-            <form action="nada.php" method="post" autocomplete="on">
+            <form action="login.php" method="post" autocomplete="on">
                 <div class="campo">
                     <span class="material-symbols-rounded">person</span>
                     <input type="email" name="login" id="ilogin" placeholder="Digite seu e-mail" required autocomplete="email" maxlength="30">
@@ -29,9 +29,10 @@
 
                 <div class=" campo">
                     <span class="material-symbols-rounded">key</span>
-                    <input type="password" name="senha" id="isenha" placeholder="Digite sua senha" readonly autocomplete="current-password" minlength="8" maxlength="20">
+                    <input type="password" name="senha" id="isenha" placeholder="Digite sua senha" required autocomplete="current-password"maxlength="20">
                     <label for="isenha">senha</label>
                 </div>
+
                 <input type="submit" value="Entrar">
                 <a href="#" class="botao">Esqueci a senha <span class="material-symbols-rounded">email</span></a>
             </form >
